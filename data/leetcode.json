@@ -1,18 +1,18 @@
 {
   "username": "kavish0_0",
-  "ranking": 33362,
-  "total_solved": 1029,
+  "ranking": 33384,
+  "total_solved": 1030,
   "solved_by_difficulty": {
-    "All": 1029,
+    "All": 1030,
     "Easy": 318,
-    "Medium": 557,
+    "Medium": 558,
     "Hard": 154
   },
-  "current_rating": 1773.3,
+  "current_rating": 1825.6,
   "peak_rating": 1947.1,
-  "global_ranking": 84950,
-  "top_percentage": 9.68,
-  "attended_contests_count": 72,
+  "global_ranking": 65290,
+  "top_percentage": 7.45,
+  "attended_contests_count": 74,
   "submission_calendar": {
     "1767225600": 2,
     "1767312000": 2,
@@ -354,7 +354,7 @@
     "1796688000": 1,
     "1796774400": 1,
     "1796860800": 1,
-    "1765411200": 1,
+    "1796947200": 1,
     "1765497600": 2,
     "1765584000": 9,
     "1765670400": 15,
@@ -952,6 +952,22 @@
       "rating_before": 1791.3,
       "delta": -18.0,
       "ranking": 5269
+    },
+    {
+      "name": "Biweekly Contest 197",
+      "start_time": 1796481000,
+      "rating_after": 1811.0,
+      "rating_before": 1773.3,
+      "delta": 37.7,
+      "ranking": 922
+    },
+    {
+      "name": "Weekly Contest 531",
+      "start_time": 1796524200,
+      "rating_after": 1825.6,
+      "rating_before": 1811.0,
+      "delta": 14.6,
+      "ranking": 2173
     }
   ]
 }
