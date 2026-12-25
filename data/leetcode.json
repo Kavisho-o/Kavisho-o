@@ -1,18 +1,18 @@
 {
   "username": "kavish0_0",
-  "ranking": 32145,
-  "total_solved": 1047,
+  "ranking": 31859,
+  "total_solved": 1048,
   "solved_by_difficulty": {
-    "All": 1047,
+    "All": 1048,
     "Easy": 324,
-    "Medium": 565,
+    "Medium": 566,
     "Hard": 158
   },
-  "current_rating": 1806.8,
+  "current_rating": 1789.2,
   "peak_rating": 1947.1,
-  "global_ranking": 71939,
-  "top_percentage": 8.2,
-  "attended_contests_count": 75,
+  "global_ranking": 78996,
+  "top_percentage": 8.98,
+  "attended_contests_count": 76,
   "submission_calendar": {
     "1767225600": 2,
     "1767312000": 2,
@@ -367,7 +367,7 @@
     "1797897600": 1,
     "1797984000": 3,
     "1798070400": 1,
-    "1766620800": 15,
+    "1798156800": 1,
     "1766707200": 1,
     "1766793600": 2,
     "1766880000": 2,
@@ -975,6 +975,14 @@
       "rating_before": 1825.6,
       "delta": -18.8,
       "ranking": 5693
+    },
+    {
+      "name": "Weekly Contest 533",
+      "start_time": 1797733800,
+      "rating_after": 1789.2,
+      "rating_before": 1806.8,
+      "delta": -17.6,
+      "ranking": 6132
     }
   ]
 }
