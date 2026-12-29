@@ -1,12 +1,12 @@
 {
   "username": "kavish0_0",
-  "ranking": 31656,
-  "total_solved": 1050,
+  "ranking": 31576,
+  "total_solved": 1051,
   "solved_by_difficulty": {
-    "All": 1050,
+    "All": 1051,
     "Easy": 325,
     "Medium": 567,
-    "Hard": 158
+    "Hard": 159
   },
   "current_rating": 1789.2,
   "peak_rating": 1947.1,
@@ -370,7 +370,7 @@
     "1798156800": 1,
     "1798329600": 5,
     "1798416000": 1,
-    "1766966400": 2,
+    "1798502400": 1,
     "1767052800": 1,
     "1767139200": 1
   },
