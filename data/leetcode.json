@@ -1,21 +1,21 @@
 {
   "username": "kavish0_0",
   "ranking": 31449,
-  "total_solved": 1053,
+  "total_solved": 1054,
   "solved_by_difficulty": {
-    "All": 1053,
-    "Easy": 327,
+    "All": 1054,
+    "Easy": 328,
     "Medium": 567,
     "Hard": 159
   },
   "current_rating": 1789.2,
   "peak_rating": 1947.1,
-  "global_ranking": 78996,
-  "top_percentage": 8.98,
+  "global_ranking": 79264,
+  "top_percentage": 9.0,
   "attended_contests_count": 76,
   "submission_calendar": {
     "1798761600": 1,
-    "1767312000": 2,
+    "1798848000": 1,
     "1767398400": 6,
     "1767484800": 22,
     "1767571200": 4,
